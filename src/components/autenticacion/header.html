@@ -1,0 +1,61 @@
+<div class="header-main">
+  <div class="logo">
+    <img class="logo__imagen" src="../../public/logo.png" alt="Logo">
+  </div>
+
+  <!-- 🔎 Busqueda de tickets -->
+  <div class="busqueda" id="busqueda-container">
+    <form id="buscar-ticket-form">
+      <input 
+        class="busqueda__input" 
+        type="text" 
+        placeholder="Consulta tu ticket" 
+        name="ticket" 
+        autocomplete="off">
+      <button type="submit" class="busqueda__logo">
+        <i class='bx bx-search-alt'></i>
+      </button>
+    </form>
+  </div>
+
+  <!-- 🔗 Menú de navegación -->
+  <nav class="menu_autenticacion" id="menu-autenticacion">
+
+    <!-- 👤 Invitado -->
+    <ul class="menu-opciones menu_autenticacion__opciones" id="menu-guest">
+      <li class="menu_autenticacion__opcion">
+        <a href="#/login" class="menu_autenticacion__link">Log In</a>
+      </li>
+      <li class="menu_autenticacion__opcion">
+        <a href="#/registro" class="menu_autenticacion__link">Sign up</a>
+      </li>
+    </ul>
+
+    <!-- 🛠️ Admin / SuperAdmin (solo visible en #/viajes) -->
+    <ul class="menu-opciones menu-opciones--principal menu oculto" id="menu-viajes">
+      <li><a href="#/ciudades" class="menu_autenticacion__link">Ciudades</a></li>
+      <li><a href="#/transportes" class="menu_autenticacion__link">Transportes</a></li>
+      <li><a href="#/viajes" class="menu_autenticacion__link">Viajes</a></li>
+    </ul>
+
+    <!-- 🏙️ Admin / SuperAdmin (solo visible en ciudades/rutas) -->
+    <ul class="menu-opciones menu-opciones--ciudades oculto" id="menu-ciudades">
+      <li><a href="#/ciudades" class="menu_autenticacion__link">Crea ciudades</a></li>
+      <li><a href="#/tablaCiudades" class="menu_autenticacion__link">Ver ciudades</a></li>
+      <li><a href="#/rutaCiudad" class="menu_autenticacion__link">Rutas</a></li>
+    </ul>
+
+    <!-- 🧳 Cliente -->
+    <ul class="menu-opciones oculto" id="menu-cliente">
+      <li><a href="#/cliente" class="menu_autenticacion__link">Ver viajes</a></li>
+      <li><a href="#/reservasCliente" class="menu_autenticacion__link">Ver reservas</a></li>
+    </ul>
+
+    <!-- 🔓 Logout -->
+    <ul class="menu-opciones oculto" id="menu-logout">
+      <li class="menu_autenticacion__opcion">
+        <a href="#" id="logout-link" class="menu_autenticacion__link">Cerrar sesión</a>
+      </li>
+    </ul>
+  </nav>
+</div>

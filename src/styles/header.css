@@ -1,0 +1,21 @@
+
+.header-main {
+  background-color: var(--colorFondo);
+  padding: 0 3vw;
+  width: 100%;
+  height: var(--headerHeight);
+  display: flex;
+  align-items: center;
+  /* gap: 14vw; */
+  justify-content: space-between;
+  flex-wrap: wrap; /* ✅ permite que baje contenido si no cabe */
+}
+
+
+@media (max-width: 414px) {
+  .header-main {
+    flex-direction: column;
+    /* gap: 2vw; */
+    align-items: center;
+  }
+}

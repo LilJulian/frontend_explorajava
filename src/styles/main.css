@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+:root{
+  --colorFondo: #A9DEA6;
+  --verdeOscuro: #10610C;
+  --verdeClaro: #E2FFD8;
+  --verdeBotones: #66bb6a;
+  --verdeBordes: #66bb6a;
+  --letraBotones: white;
+  --btnClaroHover: #a5d6a7;
+  --letraBtnVerde: #2e7d32;
+  --placeholderOscuro: #444;
+  --letrasBlancas: white;
+  --fondoBlanco: white;
+  --labelVerde: #2f4f2f;
+  --bordeAzul: #3498db;
+  --btnPagar: #28a745;
+  --btnPagarHover: #218838;
+  --btnCancelar : #dc3545;
+  --btnCancelarHover : #c82333;
+  --btnBoletos: #007bff;
+  --btnBoletosHover: #0056b3;
+  --headerHeight: 140px;
+}
+
+/* body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+} */
+
+.contenido-general {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centra verticalmente */
+  align-items: center;
+  min-height: calc(100vh - var(--headerHeight)); /* Altura de la pantalla menos el header */
+    width: auto; 
+    padding: 50px 25px;
+}
+
+@media (max-width: 414px) {
+  .contenido-general{
+    /* display: block; */
+    padding: 25px ;
+    padding-top: 7%;
+  }
+}
+

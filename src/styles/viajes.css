@@ -1,0 +1,41 @@
+.usuarios__tabla-container {
+  width: 100%;
+  overflow-x: auto; /* 👈 permite scroll horizontal */
+  -webkit-overflow-scrolling: touch; /* scroll suave en móviles */
+  margin-top: 1rem;
+}
+
+.usuarios__tabla {
+  width: 100%;
+  min-width: 900px; /* 👈 asegura que la tabla no se comprima demasiado */
+  border-collapse: collapse;
+}
+
+.usuarios__tabla th,
+.usuarios__tabla td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+.viajes__busqueda {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+#buscar-viaje {
+  padding: 0.5rem 1rem;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+@media (max-width: 414px) {
+  #buscar-viaje{
+    margin: 0 12px;
+  }
+  .viaje-card{
+    margin: 12px;
+  }
+}

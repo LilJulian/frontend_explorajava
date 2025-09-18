@@ -1,0 +1,125 @@
+.logo__imagen {
+  width: 20vw;
+  max-width: 180px; /* para que no sea gigante en pantallas muy anchas */
+}
+
+.busqueda {
+  position: relative;
+}
+
+.busqueda__input {
+  width: 20vw;
+  height: 2.8vw;
+  border-radius: 15px;
+  outline: none;
+  border: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  padding-left: 1vw;
+  font-size: 1rem;
+}
+
+.busqueda__logo {
+  height: 2.8vw;
+  width: 2.5vw;
+  border-radius: 15px;
+  position: absolute;
+  right: 0;
+  border: none;
+  background-color: var(--verdeClaro);
+  cursor: pointer;
+  font-size: 1.3vw;
+}
+
+.busqueda__logo:hover {
+  background-color: var(--verdeOscuro);
+  color: var(--letrasBlancas);
+}
+
+.menu_autenticacion{
+  display: flex;
+  gap: 8vw;
+}
+
+
+.oculto {
+  display: none;
+}
+
+.menu-opciones{
+    list-style-type: none;
+  padding: 0;
+  margin: 0;
+    gap: 7vw;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.menu_autenticacion__opciones,
+.menu_superadmin__opciones {
+  display: flex;
+  gap: 3vw;
+}
+
+.menu_autenticacion__viajes{
+  display: block;
+  
+}
+
+.menu_autenticacion__link,
+.menu_superadmin__link {
+  text-decoration: none;
+  color: var(--letrasBlancas);
+  font-size: 2vw;
+  transition: all 0.3s ease;
+}
+
+/* Efecto hover */
+.menu_autenticacion__link:hover,
+.menu_superadmin__link:hover {
+  color: var(--verdeOscuro);
+  text-shadow: 0 0 8px rgba(0, 100, 0, 0.7);
+  transform: scale(1.05);
+}
+
+.menu_superadmin__link {
+  font-size: 1.7vw;
+}
+
+.menu-opciones--principal{
+  display: flex;
+}
+
+/* .menu-opciones--ciudades{
+  display: flex;
+} */
+
+
+/* 📱 RESPONSIVE MÓVIL PEQUEÑO */
+@media (max-width: 414px) {
+
+  .logo__imagen {
+    width: 45vw;
+  }
+
+  .busqueda__input {
+    width: 75vw;
+    height: 10vw;
+    font-size: 4vw;
+  }
+
+  .busqueda__logo {
+    height: 10vw;
+    width: 10vw;
+    font-size: 5vw;
+  }
+
+  .menu_autenticacion__link {
+    font-size: 5vw;
+  }
+  .menu_autenticacion{
+    flex-direction: column;
+    align-items: center;
+    gap: 3vw;
+    padding: 3.2px;
+  }
+}
